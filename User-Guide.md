@@ -1,4 +1,4 @@
-# Instructions on How to Generate Prompts
+# Instructions on How to Generate Prompts using PFA GPT's
 
 Crafting effective prompts is essential for harnessing the full capabilities of your PFAgents Orchestrator - Latent Space Edition. Here's a step-by-step guide to generating prompts:
 
@@ -16,7 +16,7 @@ Crafting effective prompts is essential for harnessing the full capabilities of 
 
 ---
 
-# Best Practices for Prompt Engineering
+# Best Practices for AI Driven Prompt Engineering
 
 Crafting effective prompts is both an art and a science. Here are some best practices to help you excel in prompt engineering:
 
