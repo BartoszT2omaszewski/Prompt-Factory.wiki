@@ -43,3 +43,42 @@ The Activation Framework is a structured approach to identify and categorize LAT
 2. With LAT: "Critique the latest smartphone's foray into augmented reality and its implications for future human-computer interaction paradigms."
 
 In the second prompt, phrases like "foray into augmented reality" and "implications for future human-computer interaction paradigms" are LATs that guide the LLM to generate a response that taps into deeper knowledge structures concerning technology trends and HCI.
+
+
+
+### Examples of Latent Space Activation Words or Phrases
+
+#### For Enhancing Creativity:
+- "Imagine"
+- "Envision"
+- "What if"
+- "Suppose that"
+- "Explore the possibility"
+
+#### For Increasing Specificity:
+- "Detail"
+- "Explain step-by-step"
+- "Elaborate on"
+- "Provide an in-depth analysis"
+- "Describe precisely"
+
+#### For Context Understanding:
+- "Considering the context of"
+- "Given the scenario"
+- "With [specific condition] in mind"
+- "In the world of"
+- "From the perspective of"
+
+#### For Encouraging Diverse Perspectives:
+- "Through the eyes of"
+- "From the standpoint of"
+- "Imagine you are"
+- "As seen by"
+- "If you were"
+
+#### For Stimulating Thoughtful Analysis:
+- "Critique the idea that"
+- "Analyze the implications of"
+- "Reflect on the concept of"
+- "Dissect the relationship between"
+- "Evaluate the impact of"
